@@ -1,11 +1,15 @@
-# Hi there, I'm Reda El Hadfi! 👋
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E96F7&center=true&vCenter=true&width=435&lines=AI+Architect+%26+Full-Stack+Developer;5.0⭐+Freelancer+with+48%2B+Reviews;Final-Year+Software+Engineering+Student;Building+Smarter+Solutions+with+AI" alt="Typing SVG" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Reda%20El%20Hadfi&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
 </div>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-b9e5b24953c4.gif" width="400">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=🚀+AI+Architect+%26+Full-Stack+Developer;⭐+5.0+Rating+•+48%2B+Happy+Clients;🎓+Software+Engineering+Student;💡+Building+Tomorrow's+Solutions+Today" alt="Typing SVG" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
 </div>
 
 ## 🚀 About Me
@@ -22,112 +26,170 @@ With **45+ successfully delivered projects** and a **5.0-star rating** across 48
 
 ## 🛠️ Tech Stack
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+<div align="center">
 
-### Backend & APIs
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+### 💻 Programming Languages
+<img src="https://skillicons.dev/icons?i=python,js,java,c,html,css" />
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### 🎨 Frontend Development  
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,bootstrap,figma" />
 
-### AI & Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+### ⚙️ Backend Development
+<img src="https://skillicons.dev/icons?i=django,flask,nodejs,fastapi,express,spring" />
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 🗄️ Databases & Cloud
+<img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,redis,aws,docker" />
+
+### 🤖 AI & Machine Learning
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn" />
+<br>
+![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=chainlink&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+### 🛠️ Tools & DevOps
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash,postman" />
+
+</div>
 
 ## 🏆 Achievements & Stats
 
 <div align="center">
   
 ### 💼 Freelance Success
-**5.0⭐ Rating** | **48+ Reviews** | **45+ Projects Delivered** | **94% Job Success Rate**
+
+[![Freelance Rating](https://img.shields.io/badge/⭐_Rating-5.0/5.0-FFD700?style=for-the-badge&labelColor=2C3E50)](https://www.freelancer.com/u/elhadfi)
+[![Reviews](https://img.shields.io/badge/📝_Reviews-48+-4CAF50?style=for-the-badge&labelColor=2C3E50)](https://www.freelancer.com/u/elhadfi)
+[![Projects](https://img.shields.io/badge/🚀_Projects-45+-FF5722?style=for-the-badge&labelColor=2C3E50)](https://www.freelancer.com/u/elhadfi)
+[![Success Rate](https://img.shields.io/badge/📈_Success_Rate-94%25-9C27B0?style=for-the-badge&labelColor=2C3E50)](https://www.freelancer.com/u/elhadfi)
 
 </div>
 
-```
-🎯 Projects Delivered:     45+
-⭐ Average Rating:         5.0/5.0
-📈 Success Rate:           94%
-🕐 On-Time Delivery:       100%
-💰 Hourly Rate:           $30 USD
-```
+<table align="center">
+  <tr>
+    <td align="center">🎯</td>
+    <td><strong>Projects Delivered</strong></td>
+    <td>45+</td>
+  </tr>
+  <tr>
+    <td align="center">⭐</td>
+    <td><strong>Average Rating</strong></td>
+    <td>5.0/5.0</td>
+  </tr>
+  <tr>
+    <td align="center">📈</td>
+    <td><strong>Success Rate</strong></td>
+    <td>94%</td>
+  </tr>
+  <tr>
+    <td align="center">🕐</td>
+    <td><strong>On-Time Delivery</strong></td>
+    <td>100%</td>
+  </tr>
+  <tr>
+    <td align="center">💰</td>
+    <td><strong>Hourly Rate</strong></td>
+    <td>$30 USD</td>
+  </tr>
+</table>
 
 ### 🔥 Recent Highlights
-- 🤖 Built AI-powered SaaS applications with LangChain & GPT-4
-- 📊 Achieved 98% accuracy in CNN-based document data extraction
-- ☁️ Deployed 20+ scalable applications on AWS with Docker
-- 🚀 Reduced manual workload by 95% through intelligent automation
+<div align="center">
+
+🤖 **Built AI-powered SaaS applications** with LangChain & GPT-4  
+📊 **Achieved 98% accuracy** in CNN-based document data extraction  
+☁️ **Deployed 20+ scalable applications** on AWS with Docker  
+🚀 **Reduced manual workload by 95%** through intelligent automation
+
+</div>
+
+## 💎 Client Testimonials
+
+<div align="center">
+
+> *"This is exactly what I was looking for and delivered on time and on budget."*  
+> **— Dillon M., Twain Harte, United States** ⭐⭐⭐⭐⭐
+
+> *"Reda continues to impress me after every project I send his way. Many more to come!"*  
+> **— Louie B., South Benfleet, United Kingdom** ⭐⭐⭐⭐⭐
+
+> *"Very professional and excellent communication. Highly recommended!"*  
+> **— Multiple Happy Clients** ⭐⭐⭐⭐⭐
+
+</div>
+
+---
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=redaelhadfi&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=redaelhadfi&theme=radical&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
 </div>
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=redaelhadfi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redaelhadfi&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=redaelhadfi&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redaelhadfi&layout=compact&langs_count=8&theme=radical&hide_border=true"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=redaelhadfi&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=redaelhadfi&theme=radical&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=redaelhadfi&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=bf91f3&area=true&hide_border=true" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=redaelhadfi&theme=redical&bg_color=0d1117&color=f85d7f&line=f85d7f&point=ffc86b&area=true&hide_border=true" alt="GitHub Activity Graph" />
 </div>
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
 ### 🤖 AI-Powered Career Toolkit Platform
-- **Tech**: Django, React, JWT, Docker, AWS
-- **Features**: AI resume generation, interview prep, secure authentication
-- **Impact**: Full-stack career platform with containerized deployment
+**Tech Stack:** `Django` `React` `JWT` `Docker` `AWS`  
+**Key Features:** AI resume generation • Interview preparation • Secure authentication  
+**Impact:** Full-stack career platform with containerized deployment
+
+---
 
 ### 📹 Intelligent Video Analysis Platform  
-- **Tech**: AWS Lambda, S3, Rekognition, Python
-- **Features**: Asynchronous video processing, facial recognition, object detection
-- **Impact**: Near real-time analysis of large video files in the cloud
+**Tech Stack:** `AWS Lambda` `S3` `Rekognition` `Python`  
+**Key Features:** Asynchronous video processing • Facial recognition • Object detection  
+**Impact:** Near real-time analysis of large video files in the cloud
 
-### 📄 Document Intelligence System (Experio Internship)
-- **Tech**: CNN, TensorFlow, OCR, Tesseract
-- **Features**: Automated table detection and data extraction
-- **Impact**: 98% detection accuracy, 95% reduction in manual data entry
+---
+
+### 📄 Document Intelligence System
+**Tech Stack:** `CNN` `TensorFlow` `OCR` `Tesseract`  
+**Key Features:** Automated table detection • Data extraction • Pattern recognition  
+**Impact:** 98% detection accuracy • 95% reduction in manual data entry
+
+</div>
 
 ## 📈 Experience Journey
 
-```
-🎓 INPT Software Engineering Student    2022 - Present
-💼 Freelance Software Engineer          Nov 2023 - Present  
-🔬 Data Science Intern @ Experio        Jul 2023 - Aug 2023
-🏆 45+ Projects Delivered               Nov 2023 - Present
-```
+<div align="center">
+
+| � **Role** | 📅 **Duration** | 🏢 **Organization** |
+|:---:|:---:|:---:|
+| 🎓 Software Engineering Student | 2022 - Present | **INPT** |
+| 💼 Freelance Software Engineer | Nov 2023 - Present | **Freelancer.com** |
+| 🔬 Data Science Intern | Jul 2023 - Aug 2023 | **Experio** |
+| 🏆 45+ Projects Delivered | Nov 2023 - Present | **Various Clients** |
+
+</div>
 
 ## 🎯 Currently Seeking
 
-**Research Assistant Internship** - Looking to contribute to cutting-edge technology and enterprise software innovation. Passionate about leveraging AI, cloud computing, and scalable architecture to solve real-world problems.
+<div align="center">
+
+🔬 **Research Assistant Internship**  
+*Looking to contribute to cutting-edge technology and enterprise software innovation*
+
+**Passionate about:** AI • Cloud Computing • Scalable Architecture • Real-world Problem Solving
+
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Yes-brightgreen?style=for-the-badge&logo=handshake&logoColor=white)](mailto:reda.elhadfi@gmail.com)
+
+</div>
 
 ## 🌐 Let's Connect!
 
@@ -135,32 +197,23 @@ With **45+ successfully delivered projects** and a **5.0-star rating** across 48
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/redaelhadfi)
 [![Freelancer](https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/elhadfi)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reda.elhadfi@example.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/redaelhadfi)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/redaelhadfi)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reda.elhadfi@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://redaelhadfi.dev)
 
-</div>
-
-## 💭 Random Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </div>
 
 ---
 
 <div align="center">
   
-### 💡 "Building smarter solutions, one commit at a time"
+### 💡 "Building tomorrow's solutions today"
 
-*Passionate about AI • Committed to Excellence • Driven by Innovation*
+*🤖 AI Enthusiast • 💻 Full-Stack Developer • 🚀 Problem Solver*
 
-![Profile Views](https://komarev.com/ghpvc/?username=redaelhadfi&color=blueviolet&style=flat-square&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/redaelhadfi?style=flat-square&color=blueviolet)
-![GitHub stars](https://img.shields.io/github/stars/redaelhadfi?style=flat-square&color=blueviolet)
+![Profile Views](https://komarev.com/ghpvc/?username=redaelhadfi&color=ff69b4&style=for-the-badge&label=Profile+Views)
 
 </div>
 
 <div align="center">
-  ⭐️ From <a href="https://github.com/redaelhadfi">redaelhadfi</a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
 </div>
