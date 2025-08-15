@@ -1,0 +1,21 @@
+# Override GitHub language detection
+*.ipynb linguist-language=Python
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-language=JavaScript
+*.ts linguist-language=TypeScript
+*.py linguist-language=Python
+*.java linguist-language=Java
+*.cpp linguist-language=C++
+
+# Mark documentation and config files as documentation
+*.md linguist-documentation=true
+*.txt linguist-documentation=true
+*.yml linguist-documentation=true
+*.yaml linguist-documentation=true
+*.json linguist-documentation=true
+
+# Mark vendor/generated files to be ignored
+node_modules/* linguist-vendored=true
+dist/* linguist-vendored=true
+build/* linguist-vendored=true

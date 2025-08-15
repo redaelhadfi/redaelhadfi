@@ -43,8 +43,8 @@ With **45+ successfully delivered projects** and a **5.0-star rating** across 48
 ### 🤖 AI & Machine Learning
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn" />
 <br>
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=chainlink&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=chainlink&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
 
 ### 🛠️ Tools & DevOps
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash,postman" />
@@ -106,14 +106,68 @@ With **45+ successfully delivered projects** and a **5.0-star rating** across 48
 
 <div align="center">
 
-> *"This is exactly what I was looking for and delivered on time and on budget."*  
-> **— Dillon M., Twain Harte, United States** ⭐⭐⭐⭐⭐
+### What My Clients Say About Me
 
-> *"Reda continues to impress me after every project I send his way. Many more to come!"*  
-> **— Louie B., South Benfleet, United Kingdom** ⭐⭐⭐⭐⭐
+</div>
 
-> *"Very professional and excellent communication. Highly recommended!"*  
-> **— Multiple Happy Clients** ⭐⭐⭐⭐⭐
+<table>
+<tr>
+<td width="50%">
+
+### 🚀 Deploy Firebase User Data Form
+**💰 $200 AUD** • ⭐⭐⭐⭐⭐ **5.0/5**
+
+*"Reda E is very talented and a great communicator. I would recommend him to anyone who wants to get the job done! Mat C - Managing Director - K2 Projects."*
+
+**Mathew C.** • 🇦🇺 Australia • *30 days ago*
+`Cloud Computing` `Email Handling` `Web Development` `Frontend Development` `Google Firebase`
+
+</td>
+<td width="50%">
+
+### 📊 Firebase & Vercel Dashboard Development
+**💰 $1,019 USD** • ⭐⭐⭐⭐⭐ **5.0/5**
+
+*"This is exactly what I was looking for and delivered on time and on budget."*
+
+**Dillon M.** • 🇺🇸 United States • *30 days ago*
+`JavaScript` `HTML` `Google Firebase` `Tailwind CSS` `Vercel`
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 🔧 Our 7-Step Artificial Turf Cleaning Process
+**💰 $600 USD** • ⭐⭐⭐⭐⭐ **5.0/5**
+
+*"Reda continues to impress me after every project I send his way. Many more to come!"*
+
+**Louie B.** • 🇬🇧 United Kingdom • *2 months ago*
+`PHP` `C Programming` `JavaScript` `Python` `Software Architecture`
+
+</td>
+<td>
+
+### 🤖 Kaggle Notebook: Text Generation for Python Code
+**💰 $250 USD** • ⭐⭐⭐⭐⭐ **5.0/5**
+
+*"Reda E. responded quickly even with different time zones. He finished the work ahead of schedule. What I appreciated most is the time he took afterwards to walk me through any difficulties I had."*
+
+**Erika B.** • 🇺🇸 United States • *4 months ago*
+`Java` `Python` `Machine Learning` `Generative AI`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+> ### 🌟 **48+ Five-Star Reviews** • **94% Success Rate** • **100% On-Time Delivery**
+> 
+> *"Professional, reliable, and delivers exceptional results every time"*
+
+[![View All Reviews](https://img.shields.io/badge/View%20All%2048%20Reviews-FF6B6B?style=for-the-badge&logo=star&logoColor=white)](https://www.freelancer.com/u/elhadfi)
 
 </div>
 
@@ -129,7 +183,7 @@ With **45+ successfully delivered projects** and a **5.0-star rating** across 48
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=redaelhadfi&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redaelhadfi&layout=compact&langs_count=8&theme=radical&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redaelhadfi&layout=compact&langs_count=8&theme=radical&hide_border=true&hide=Jupyter%20Notebook"/>
 </div>
 
 <div align="center">
